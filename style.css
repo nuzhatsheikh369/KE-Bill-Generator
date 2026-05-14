@@ -1,0 +1,105 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#0f172a,#1e293b);
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+.container{
+  width:100%;
+  max-width:450px;
+  background:#fff;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+h1{
+  text-align:center;
+  margin-bottom:20px;
+  color:#0f172a;
+}
+
+.input-box{
+  display:flex;
+  flex-direction:column;
+}
+
+label{
+  margin-top:10px;
+  margin-bottom:5px;
+  font-weight:bold;
+}
+
+input{
+  padding:12px;
+  border:2px solid #ccc;
+  border-radius:8px;
+  outline:none;
+  font-size:16px;
+}
+
+input:focus{
+  border-color:#2563eb;
+}
+
+button{
+  margin-top:20px;
+  padding:12px;
+  border:none;
+  background:#2563eb;
+  color:white;
+  font-size:18px;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#1d4ed8;
+}
+
+.bill-box{
+  margin-top:25px;
+  background:#f1f5f9;
+  padding:20px;
+  border-radius:10px;
+  display:none;
+}
+
+.bill-box h2{
+  text-align:center;
+  margin-bottom:15px;
+  color:#0f172a;
+}
+
+.bill-box p,
+.bill-box h3{
+  margin:10px 0;
+  color:#111827;
+}
+
+@media(max-width:500px){
+
+  .container{
+    padding:18px;
+  }
+
+  h1{
+    font-size:24px;
+  }
+
+  button{
+    font-size:16px;
+  }
+
+}

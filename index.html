@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KE Bill Generator</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="container">
+    <h1>KE Bill Generator</h1>
+
+    <div class="input-box">
+      <label>Customer Name</label>
+      <input type="text" id="name" placeholder="Enter Name">
+
+      <label>Units Consumed</label>
+      <input type="number" id="units" placeholder="Enter Units">
+
+      <button onclick="generateBill()">Generate Bill</button>
+    </div>
+
+    <div class="bill-box" id="billBox">
+      <h2>Electricity Bill</h2>
+
+      <p><strong>Name:</strong> <span id="customerName"></span></p>
+      <p><strong>Units:</strong> <span id="totalUnits"></span></p>
+      <p><strong>Per Unit Cost:</strong> Rs. <span id="unitPrice"></span></p>
+      <p><strong>Tax:</strong> Rs. <span id="tax"></span></p>
+
+      <h3>Total Bill: Rs. <span id="totalBill"></span></h3>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
